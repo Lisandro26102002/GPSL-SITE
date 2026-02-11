@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GPSL — Schedule</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html">GPSL</a>
+    <nav class="nav__links">
+      <a class="nav__link" href="index.html">HOME</a>
+      <a class="nav__link" href="news.html">NEWS</a>
+      <a class="nav__link" href="schedule.html">SCHEDULE</a>
+      <a class="nav__link" href="stats.html">STATS</a>
+      <a class="nav__link" href="contact.html">CONTACT</a>
+    </nav>
+    <a class="btn btn--gold" href="register.html">REGISTER</a>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="page-title">SCHEDULE</h1>
+      <p class="page-subtitle">Weekly fixtures & kickoff times.</p>
+
+      <div class="card">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>DATE</th>
+              <th>TIME</th>
+              <th>MATCH</th>
+              <th>LOCATION</th>
+              <th>STATUS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Mar 2, 2026</td>
+              <td>3:15 PM</td>
+              <td>Nova FC vs Green United</td>
+              <td>Gwen Cherry Park</td>
+              <td><span class="pill">Scheduled</span></td>
+            </tr>
+            <tr>
+              <td>Mar 2, 2026</td>
+              <td>5:00 PM</td>
+              <td>Miami City vs Kings FC</td>
+              <td>Gwen Cherry Park</td>
+              <td><span class="pill">Scheduled</span></td>
+            </tr>
+            <tr>
+              <td>Mar 9, 2026</td>
+              <td>4:00 PM</td>
+              <td>Green United vs Miami City</td>
+              <td>Gwen Cherry Park</td>
+              <td><span class="pill">Scheduled</span></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="small-note" style="margin:14px 0 0;">
+          Tip: Later we can connect this table to Google Sheets so you update schedule without touching code.
+        </p>
+      </div>
+
+      <div class="footer">
+        <span>© GPSL — Golden Pro Soccer League</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

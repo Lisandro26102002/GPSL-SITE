@@ -1,0 +1,8 @@
+// Highlight active nav link based on current page file name
+(function(){
+  const path = window.location.pathname.split("/").pop() || "index.html";
+  document.querySelectorAll(".nav__link").forEach(a => {
+    const href = a.getAttribute("href");
+    if (href === path) a.classList.add("is-active");
+  });
+})();

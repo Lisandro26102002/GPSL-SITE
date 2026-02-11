@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GPSL — Register</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html">GPSL</a>
+    <nav class="nav__links">
+      <a class="nav__link" href="index.html">HOME</a>
+      <a class="nav__link" href="news.html">NEWS</a>
+      <a class="nav__link" href="schedule.html">SCHEDULE</a>
+      <a class="nav__link" href="stats.html">STATS</a>
+      <a class="nav__link" href="contact.html">CONTACT</a>
+    </nav>
+    <a class="btn btn--gold" href="register.html">REGISTER</a>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="page-title">TEAM REGISTRATION</h1>
+      <p class="page-subtitle">Entry fee: <span class="pill">$2000 per team</span></p>
+
+      <div class="grid">
+        <div class="card">
+          <h3 style="margin-top:0;">Pay Registration</h3>
+          <p class="small-note">
+            Secure checkout powered by Stripe. After payment, please submit your team details using the Contact form.
+          </p>
+          <a class="btn btn--gold" href="https://buy.stripe.com/YOUR_LINK_HERE" target="_blank" rel="noopener">
+            PAY $2000
+          </a>
+          <p class="small-note" style="margin-top:14px;">
+            What you’ll need: Team name, manager name, phone, roster (up to your league rules), and jersey colors.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top:0;">What’s included</h3>
+          <ul class="small-note" style="margin:0; padding-left:18px;">
+            <li>11v11 league format</li>
+            <li>Official schedule + standings</li>
+            <li>Match stats and recaps</li>
+            <li>Professional media presence</li>
+          </ul>
+          <div style="margin-top:14px;">
+            <a class="btn btn--ghost" href="schedule.html">VIEW SCHEDULE</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>© GPSL — Golden Pro Soccer League</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

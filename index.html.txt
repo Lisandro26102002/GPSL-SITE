@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GPSL — Golden Pro Soccer League</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html">GPSL</a>
+    <nav class="nav__links">
+      <a class="nav__link" href="index.html">HOME</a>
+      <a class="nav__link" href="news.html">NEWS</a>
+      <a class="nav__link" href="schedule.html">SCHEDULE</a>
+      <a class="nav__link" href="stats.html">STATS</a>
+      <a class="nav__link" href="contact.html">CONTACT</a>
+    </nav>
+    <a class="btn btn--gold" href="register.html">REGISTER</a>
+  </header>
+
+  <main class="hero">
+    <div class="hero__overlay"></div>
+
+    <section class="hero__content">
+      <div class="badge">
+        <div class="badge__top">GPSL</div>
+        <div class="badge__mid">SOCCER LEAGUE</div>
+      </div>
+
+      <h1 class="hero__title">GOLDEN PRO SOCCER LEAGUE</h1>
+      <p class="hero__subtitle">THE MOST COMPETITIVE 11v11 LEAGUE</p>
+
+      <div class="hero__actions">
+        <a class="btn btn--gold" href="register.html">REGISTER TEAM ($2000)</a>
+        <a class="btn btn--ghost" href="schedule.html">VIEW SCHEDULE</a>
+        <a class="btn btn--ghost" href="stats.html">VIEW STATS</a>
+      </div>
+
+      <a class="btn btn--small" href="news.html">MORE INFO</a>
+
+      <div class="footer" style="border-top:none;margin-top:44px;">
+        <span>© GPSL — Golden Pro Soccer League</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

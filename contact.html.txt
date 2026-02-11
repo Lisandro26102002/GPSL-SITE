@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GPSL — Contact</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html">GPSL</a>
+    <nav class="nav__links">
+      <a class="nav__link" href="index.html">HOME</a>
+      <a class="nav__link" href="news.html">NEWS</a>
+      <a class="nav__link" href="schedule.html">SCHEDULE</a>
+      <a class="nav__link" href="stats.html">STATS</a>
+      <a class="nav__link" href="contact.html">CONTACT</a>
+    </nav>
+    <a class="btn btn--gold" href="register.html">REGISTER</a>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="page-title">CONTACT</h1>
+      <p class="page-subtitle">Send team info, questions, or partnership inquiries.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h3 style="margin-top:0;">Contact Form</h3>
+          <!-- Simple mailto form (works without backend). Later we can connect Netlify Forms. -->
+          <form class="form" action="mailto:youremail@example.com" method="post" enctype="text/plain">
+            <input class="input" name="name" placeholder="Full Name" required />
+            <input class="input" name="phone" placeholder="Phone Number" />
+            <input class="input" name="team" placeholder="Team Name" />
+            <input class="input" name="email" placeholder="Email" required />
+            <textarea class="input" name="message" rows="6" placeholder="Message / Team details" required></textarea>
+            <button class="btn btn--gold" type="submit">SEND</button>
+          </form>
+
+          <p class="small-note" style="margin-top:12px;">
+            Tip: If you deploy on Netlify, we can enable <b>Netlify Forms</b> so messages arrive to your email without any backend.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top:0;">League Info</h3>
+          <p class="small-note" style="margin-top:0;">
+            Email: <b>youremail@example.com</b><br/>
+            Phone: <b>(305) 000-0000</b><br/>
+            Location: <b>Miami, FL</b>
+          </p>
+          <a class="btn btn--ghost" href="register.html">REGISTER TEAM</a>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>© GPSL — Golden Pro Soccer League</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

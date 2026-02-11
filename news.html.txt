@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GPSL — News</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html">GPSL</a>
+    <nav class="nav__links">
+      <a class="nav__link" href="index.html">HOME</a>
+      <a class="nav__link" href="news.html">NEWS</a>
+      <a class="nav__link" href="schedule.html">SCHEDULE</a>
+      <a class="nav__link" href="stats.html">STATS</a>
+      <a class="nav__link" href="contact.html">CONTACT</a>
+    </nav>
+    <a class="btn btn--gold" href="register.html">REGISTER</a>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="page-title">NEWS & MATCH RECAPS</h1>
+      <p class="page-subtitle">Highlights, scores, and weekly summaries.</p>
+
+      <div class="card" style="margin-bottom:14px;">
+        <h3 style="margin-top:0;">Nova FC 3–0 Green United</h3>
+        <p class="small-note">
+          Nova controlled possession and finished clinically. Daniel scored twice and the defense kept a clean sheet.
+        </p>
+        <div class="pill">Mar 2, 2026</div>
+      </div>
+
+      <div class="card" style="margin-bottom:14px;">
+        <h3 style="margin-top:0;">Miami City 2–1 Kings FC</h3>
+        <p class="small-note">
+          A late winner sealed the match. Strong midfield performance and high pressing all game.
+        </p>
+        <div class="pill">Mar 2, 2026</div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-top:0;">Weekly Roundup</h3>
+        <p class="small-note">
+          Week 1 delivered big moments and standout performances. Check Stats for updated standings and top scorers.
+        </p>
+      </div>
+
+      <div class="footer">
+        <span>© GPSL — Golden Pro Soccer League</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
